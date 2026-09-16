@@ -16,6 +16,23 @@
       "message": "code looks ok, if this fixes your issue feel free to drop v+1",
       "revId": "114a8f8cc99e2e361fa9d86c482c407d1ab2321a",
       "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59e86aa5_26493b4f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1001176
+      },
+      "writtenOn": "2026-09-16T17:26:43Z",
+      "side": 1,
+      "message": "required on waffle\n\nhttps://review.lineageos.org/c/LineageOS/android_frameworks_native/+/500362/comments/29e95298_49a145b8",
+      "revId": "114a8f8cc99e2e361fa9d86c482c407d1ab2321a",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
     }
   ]
 }
