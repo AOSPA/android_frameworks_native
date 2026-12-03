@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "93c72b34_9b6431be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000469
+      },
+      "writtenOn": "2026-12-03T15:03:15Z",
+      "side": 1,
+      "message": "this change is no longer necessary:\n- FrontEnd/RequestedLayerState.cpp:141 now starts every layer at V0_SRGB, not UNKNOWN.\n- Layer::translateDataspace() (Layer.cpp:1628) maps any UNKNOWN a client sets to V0_SRGB before it reaches the snapshot.\n- So the client composition layers built in LayerFE.cpp:165 should almost never carry UNKNOWN. The commit message\u0027s premise (\"initialized as unknown by default\") no longer holds.",
+      "revId": "5956e51230141b38a1dab31a12920cbc70be98b2",
+      "serverId": "3162e3d8-d894-470e-abd9-724f7b0effad"
+    }
+  ]
+}
